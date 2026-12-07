@@ -19,7 +19,7 @@ Open the newest release. Under **Assets**, take **one** file:
 |---|---|---|
 | **Windows 10 / 11** | the file whose name ends in **`Setup.exe`** | The installer. Recommended. |
 | **Ubuntu / Linux** | **`KP-SUTRA.AppImage`** | The whole program in one file. |
-| Windows, without installing | the file whose name ends in **`Portable.zip`** | Unzip and run. It does **not** update itself. |
+| Windows, without installing | the file whose name ends in **`Portable.zip`** | Unzip and run. It updates itself, like the installed copy. |
 
 You can ignore the other files (`.nupkg`, `.json`, `RELEASES-…`). The program
 uses them to update itself.
@@ -204,6 +204,6 @@ To report a problem, open the **Issues** tab of this page.
 
 ## Licence
 
-KP-SUTRA is released under the **GNU AGPL-3.0** licence. Planet positions come
-from NASA's JPL DE440 data. The program's screens use Qt for Python (PySide6),
-under the LGPL-3.0 licence.
+KP-SUTRA is **free to use**. © 2024–2026 Manoj Lohar. **All rights
+reserved.** Planet positions come from NASA's JPL DE440 data. The program's
+screens use Qt for Python (PySide6), under the LGPL-3.0 licence.
